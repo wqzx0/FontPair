@@ -48,14 +48,6 @@ Imported fonts are excluded from ZIPs by default. Include them only if you have 
 
 Use Cmd in place of Ctrl on macOS. Editable fields retain their own shortcuts.
 
-## Build and test
-
-```sh
-npm test
-npm run build
-npm run preview
-```
-
 ## License
 
 [MIT](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Contributing](CONTRIBUTING.md)
